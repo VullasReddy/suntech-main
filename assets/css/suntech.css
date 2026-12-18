@@ -1,0 +1,1465 @@
+/* ==========================================================
+   SunTech Solutions – overrides on top of the Hostez template
+   (replaces the template's grey placeholder photos/backgrounds)
+   ========================================================== */
+
+/* Logo sizing */
+.logo .logo_img img,
+.logo .logo_img3 img {
+    max-height: 54px;
+    width: auto;
+}
+
+.about-area.style_three .about-single-item {
+    margin-bottom: 30px;
+}
+
+.about-area.style_three h3.about-title {
+    color: #fe8731;
+}
+
+.footer-logo img {
+    max-height: 64px;
+    width: auto;
+}
+
+.mean-container .mean-bar {
+    background: #041341 !important;
+}
+
+.mean-container .mean-bar::before {
+    content: "";
+    width: 190px;
+    height: 52px;
+    top: 10px;
+    left: 12px;
+    background: url(../images/suntech-logo.png) left center / contain no-repeat;
+}
+
+/* Hero */
+.slider-area {
+    background: linear-gradient(110deg, rgba(1, 12, 92, .96) 0%, rgba(4, 19, 65, .90) 50%, rgba(5, 111, 255, .55) 100%),
+        url(../images/suntech/tsi_cityscape_banner.jpg) center center / cover no-repeat;
+}
+
+.slider-content h1 {
+    font-size: 58px;
+    line-height: 1.15;
+}
+
+.hero-thumb.suntech-hero-thumb {
+    position: relative;
+    text-align: right;
+}
+
+.suntech-hero-thumb .hero-main-img {
+    width: 100%;
+    max-width: 560px;
+    height: 520px;
+    object-fit: cover;
+    border-radius: 280px 280px 30px 280px;
+    border: 8px solid rgba(255, 255, 255, .12);
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .45);
+}
+
+.suntech-hero-badge {
+    position: absolute;
+    left: 0;
+    bottom: 60px;
+    background: #fff;
+    border-radius: 16px;
+    padding: 18px 22px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .3);
+    text-align: left;
+}
+
+.suntech-hero-badge h4 {
+    color: #041341;
+    font-size: 30px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.suntech-hero-badge p {
+    color: #636363;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.suntech-hero-badge.top {
+    left: auto;
+    right: -10px;
+    top: 40px;
+    bottom: auto;
+}
+
+.suntech-hero-badge i {
+    color: #fe8731;
+    margin-right: 6px;
+}
+
+/* Proposal strip (template's domain bar) */
+.row.domain_bg {
+    background: linear-gradient(100deg, #056FFF 0%, #1355e3 45%, #041341 100%);
+    border-radius: 20px;
+}
+
+.domain-area .domain-thumb img.suntech-strip-img {
+    width: 100%;
+    max-width: 333px;
+    height: 198px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.domain-title span {
+    font-size: 14px;
+}
+
+/* Light feature background */
+.feature-area {
+    background: linear-gradient(180deg, #010C5C 0%, #041341 100%);
+}
+
+/* Icon slots that now carry Font Awesome glyphs */
+.feature-icon.style_1 i,
+.feature-icons i,
+.service-icon i,
+.pricing_icon i,
+.category-icon i {
+    font-size: 36px;
+    line-height: 1;
+    background: linear-gradient(135deg, #056FFF 0%, #fe8731 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.feature-icons i {
+    font-size: 46px;
+}
+
+.pricing_icon i {
+    font-size: 52px;
+}
+
+.category-icon i {
+    font-size: 40px;
+}
+
+.service-icon i {
+    font-size: 44px;
+}
+
+/* About images */
+.about_thumb img.suntech-about-main {
+    width: 100%;
+    max-width: 567px;
+    height: 600px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.about-thumb_2 img.suntech-about-small {
+    width: 300px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 24px;
+    border: 8px solid #fff;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .2);
+}
+
+.about_thumb.info img,
+.about_thumb img.suntech-img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+/* Pricing cards used as service / job cards */
+.pricing-single-items span.pricing.suntech-stat {
+    position: static;
+    display: block;
+    margin-top: 10px;
+    font-size: 32px;
+}
+
+.pricing-title span {
+    display: block;
+}
+
+.pricing-feature ul li {
+    line-height: 1.5;
+}
+
+/* Feature thumb (right side image) */
+.feature_thumb img.suntech-feature-img {
+    width: 100%;
+    max-width: 620px;
+    height: 520px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+/* Leadership cards in the testimonial slot */
+.testimonial-area {
+    background: #000D66;
+}
+
+.testi-author-thumb img {
+    width: 76px;
+    height: 76px;
+    object-fit: cover;
+    border-radius: 50%;
+    object-position: top;
+}
+
+.testi-brand img {
+    max-height: 30px;
+    width: auto;
+}
+
+.hosting-rating-right.suntech-award {
+    text-align: right;
+    color: #fff;
+}
+
+.hosting-rating-right.suntech-award h3 {
+    color: #fe8731;
+    font-size: 44px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.hosting-rating-right.suntech-award p {
+    color: #fff;
+    margin: 0;
+}
+
+/* FAQ background */
+.row.faq_home_one_bg {
+    background: linear-gradient(135deg, #011875 0%, #041341 60%, #00149d 100%);
+    border-radius: 20px;
+}
+
+.faq_thumb img.suntech-faq-img {
+    width: 100%;
+    max-width: 434px;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.faq-thumb img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+/* News / blog thumbs */
+.single-blog-thumb img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+/* Footer */
+.footer-area {
+    background: linear-gradient(180deg, #010C5C 0%, #000845 100%);
+}
+
+.footer-contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-contact-list li {
+    color: #ccd0e2;
+    margin-bottom: 14px;
+    display: flex;
+    gap: 12px;
+    font-size: 15px;
+}
+
+.footer-contact-list li i {
+    color: #fe8731;
+    margin-top: 4px;
+}
+
+.footer-contact-list li a {
+    color: #ccd0e2;
+}
+
+.footer-contact-list li a:hover {
+    color: #fff;
+}
+
+/* Inner page breadcrumb */
+.breadcumb-area {
+    background: linear-gradient(110deg, rgba(0, 20, 157, .95) 0%, rgba(4, 19, 65, .88) 60%, rgba(5, 111, 255, .5) 100%),
+        url(../images/suntech/hero_corporate_workspace.jpg) center center / cover no-repeat;
+}
+
+.hosting-thumb img.suntech-bread-img {
+    width: 100%;
+    max-width: 520px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 200px 200px 30px 200px;
+    border: 8px solid rgba(255, 255, 255, .12);
+}
+
+/* Leadership page */
+.leader-quote {
+    background: #F6F4F5;
+    border-left: 4px solid #fe8731;
+    padding: 22px 26px;
+    border-radius: 12px;
+    font-size: 19px;
+    font-weight: 700;
+    color: #041341;
+    font-style: italic;
+    margin: 18px 0 22px;
+}
+
+.about_thumb img.leader-photo {
+    width: 100%;
+    max-width: 460px;
+    height: 540px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 30px;
+}
+
+/* Award cards */
+.award-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 44px 30px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(4, 19, 65, .08);
+    margin-bottom: 30px;
+}
+
+.award-card i {
+    font-size: 56px;
+    color: #fe8731;
+    margin-bottom: 18px;
+}
+
+.award-card h3 {
+    color: #041341;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.award-card h5 {
+    color: #056FFF;
+    font-weight: 700;
+    margin: 8px 0 4px;
+}
+
+.award-card p {
+    margin: 0;
+    color: #636363;
+}
+
+/* Skill chips on job cards */
+.job-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: center;
+    margin: 10px 0 0;
+}
+
+.job-skills span {
+    background: rgba(5, 111, 255, .1);
+    color: #056FFF;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 30px;
+}
+
+/* Contact */
+.contact-information .contacts-title h6 {
+    word-break: break-word;
+}
+
+.contact-form-box select {
+    width: 100%;
+    height: 60px;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+    padding: 0 20px;
+    color: #636363;
+    background: #fff;
+    margin-bottom: 30px;
+}
+
+/* Legal pages */
+.legal-content {
+    padding: 100px 0;
+}
+
+.legal-content h3 {
+    color: #041341;
+    font-weight: 800;
+    margin: 30px 0 12px;
+}
+
+.legal-content p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+@media (max-width: 991px) {
+    .slider-content h1 {
+        font-size: 40px;
+    }
+
+    .suntech-hero-thumb .hero-main-img {
+        height: 380px;
+        margin-top: 40px;
+    }
+
+    .suntech-hero-badge.top {
+        right: 0;
+    }
+
+    .about_thumb img.suntech-about-main,
+    .about_thumb.info img,
+    .about_thumb img.suntech-img,
+    .feature_thumb img.suntech-feature-img,
+    .faq-thumb img,
+    .about_thumb img.leader-photo {
+        height: 380px;
+    }
+
+    .hosting-thumb img.suntech-bread-img {
+        display: none;
+    }
+}
+
+@media (max-width: 575px) {
+    .slider-content h1 {
+        font-size: 32px;
+    }
+
+    .suntech-hero-badge {
+        position: static;
+        display: inline-block;
+        margin: 12px 6px 0 0;
+    }
+
+    .about-thumb_2 img.suntech-about-small {
+        width: 200px;
+        height: 180px;
+    }
+}
+
+/* ---------- Alignment: equal-height cards, buttons pinned to the bottom ---------- */
+.feature-area .row>[class*="col-"]:not(.col-lg-12),
+.pricing-area .row>[class*="col-"]:not(.col-lg-12),
+.blog-area .row>[class*="col-"]:not(.col-lg-12) {
+    display: flex;
+}
+
+.feature-single-box.style_1,
+.pricing-single-items.style_one,
+.single-blog-box {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.feature-single-box.style_1 .feature-content {
+    flex: 1;
+}
+
+.pricing-single-items .pricing-body {
+    flex: 1;
+}
+
+.pricing-btn {
+    margin-top: 32px;
+}
+
+.pricing-btn a {
+    display: block;
+    width: 100%;
+    padding: 10px 20px;
+}
+
+.single-blog-box .blog-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.single-blog-box .blog-content .blog-btn {
+    margin-top: auto;
+}
+
+.pricing-single-items span.pricing.suntech-stat small {
+    display: block;
+    font-size: 14px;
+    color: #ccd0e2;
+    font-weight: 500;
+    font-family: "Mulish";
+    margin-top: 2px;
+}
+
+/* Leaders: two static cards, same height */
+.suntech-leaders {
+    padding-bottom: 110px;
+}
+
+.suntech-leaders .section-title p {
+    margin: 0 auto;
+}
+
+.suntech-leaders .testimonial-single-item {
+    width: 100%;
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.suntech-leaders .testimonial-content {
+    flex: 1;
+}
+
+/* Hero buttons */
+.slider-all-btn {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+.suntech-btn-outline a {
+    background: transparent !important;
+    border: 2px solid #fff;
+}
+
+.suntech-btn-outline a:hover {
+    border-color: #fe8731;
+}
+
+.suntech-text-news .single-blog-box {
+    border-radius: 10px;
+}
+
+.suntech-text-news .blog-content {
+    border-radius: 10px;
+    padding-top: 30px;
+}
+
+.suntech-text-news .meta-blog {
+    position: static;
+    align-self: flex-start;
+    margin-bottom: 20px;
+}
+
+.suntech-text-news .blog-content::before {
+    display: none;
+}
+
+.suntech-text-news .blog-content .blog-btn {
+    margin-top: auto;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, .1);
+}
+
+.suntech-text-news .blog-content>p {
+    margin-bottom: 24px;
+}
+
+/* SUNTECH HERO — FULL BLEED IMAGE */
+
+.suntech-full-hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* Keep the existing text above the image */
+
+.suntech-full-hero .slider-content {
+    position: relative;
+    z-index: 5;
+}
+
+/* Full-height right-side photograph */
+
+.suntech-full-hero .hero-left {
+    position: absolute !important;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 58%;
+    height: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+    z-index: 1;
+    transform: none !important;
+}
+
+.suntech-full-hero .suntech-hero-thumb {
+    position: relative !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    transform: none !important;
+}
+
+/* Remove unwanted decorative layers */
+
+.suntech-full-hero .suntech-hero-thumb::before,
+.suntech-full-hero .suntech-hero-thumb::after {
+    display: none !important;
+}
+
+/* Clear image with left-side blending only */
+
+.suntech-full-hero .hero-main-img {
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+    height: 100% !important;
+    object-fit: cover;
+    object-position: center;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    opacity: 1 !important;
+    filter: none !important;
+
+    -webkit-mask-image: linear-gradient(to right,
+            transparent 0%,
+            rgba(0, 0, 0, 0.2) 10%,
+            rgba(0, 0, 0, 0.7) 23%,
+            #000 38%,
+            #000 100%);
+
+    mask-image: linear-gradient(to right,
+            transparent 0%,
+            rgba(0, 0, 0, 0.2) 10%,
+            rgba(0, 0, 0, 0.7) 23%,
+            #000 38%,
+            #000 100%);
+}
+
+/* Keep decorative animations behind photograph */
+
+.suntech-full-hero .slider_all-spane {
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Tablet and mobile responsiveness */
+
+@media (max-width: 991px) {
+
+    .suntech-full-hero .hero-left {
+        position: relative !important;
+        width: 100%;
+        height: 420px;
+        margin-top: 35px !important;
+    }
+
+    .suntech-full-hero .hero-main-img {
+        -webkit-mask-image: linear-gradient(to bottom,
+                transparent 0%,
+                #000 25%);
+
+        mask-image: linear-gradient(to bottom,
+                transparent 0%,
+                #000 25%);
+    }
+}
+
+@media (max-width: 575px) {
+
+    .suntech-full-hero .hero-left {
+        height: 300px;
+    }
+}
+
+/* SUNTECH HERO — RIGHT SIDE POSITION FIX */
+
+@media (min-width: 992px) {
+
+    .suntech-full-hero .hero-left {
+        position: absolute !important;
+        inset: 0 0 0 auto !important;
+        width: 58% !important;
+        height: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .suntech-full-hero .hero-main-img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center !important;
+        opacity: 1 !important;
+
+        -webkit-mask-image: linear-gradient(to right,
+                transparent 0%,
+                #000 28%,
+                #000 100%) !important;
+
+        mask-image: linear-gradient(to right,
+                transparent 0%,
+                #000 28%,
+                #000 100%) !important;
+    }
+}
+
+/* SUNTECH — WHY BUSINESSES CHOOSE US */
+
+.suntech-why-choose .feature-content.style_one {
+    padding: 0 28px 12px;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+/* Card headings */
+
+.suntech-why-choose h3.feature-title.style_1 {
+    font-size: 24px;
+    line-height: 1.35;
+    margin: 28px 0 14px;
+    font-weight: 600;
+}
+
+/* Card descriptions */
+
+.suntech-why-choose .feature-content.style_one p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 767px) {
+    .suntech-why-choose .feature-content.style_one {
+        padding: 0 22px 10px;
+    }
+
+    .suntech-why-choose h3.feature-title.style_1 {
+        font-size: 22px;
+    }
+}
+
+/* =========================================
+   SUNTECH — LUXURY EDITORIAL HERO
+========================================= */
+
+.slider-area.suntech-editorial-hero {
+    position: relative;
+    height: auto !important;
+    min-height: 0 !important;
+    margin-top: -99px;
+    padding: 170px 0 65px;
+    background: #071344 !important;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.suntech-editorial-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Award-winning label */
+
+.editorial-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    color: #ff8731;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.editorial-eyebrow span {
+    display: none;
+}
+
+/* Editorial content layout */
+
+.editorial-content {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    align-items: end;
+    gap: 65px;
+    margin-bottom: 45px;
+}
+
+/* Main headline */
+
+.editorial-heading h1 {
+    color: #ffffff;
+    font-size: clamp(40px, 4.2vw, 76px);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -2px;
+    margin: 0;
+}
+
+/* Description */
+
+.editorial-description p {
+    color: #ccd0e2;
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 0 0 26px;
+    max-width: 480px;
+}
+
+/* Buttons */
+
+.editorial-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.editorial-buttons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 25px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 3px;
+    text-decoration: none;
+}
+
+.editorial-primary {
+    background: linear-gradient(110deg,
+            #ff5100,
+            #ff8731);
+    color: #ffffff !important;
+    border: 1px solid transparent;
+}
+
+.editorial-secondary {
+    background: transparent;
+    border: 1px solid #ffffff;
+    color: #ffffff !important;
+}
+
+/* Architectural photography layout */
+
+.editorial-visual {
+    display: grid;
+    grid-template-columns: 70% 30%;
+    height: 390px;
+    position: relative;
+}
+
+/* Orange architectural accent */
+
+.editorial-accent {
+    display: none !important;
+}
+
+.editorial-accent {
+    display: none !important;
+}
+
+/* Main corporate photograph */
+
+.editorial-main-photo {
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+}
+
+.editorial-main-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 60%;
+}
+
+/* Secondary photograph */
+
+.editorial-side-photo {
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    margin-left: 8px;
+}
+
+.editorial-side-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Tablet responsiveness */
+
+@media (max-width: 991px) {
+
+    .slider-area.suntech-editorial-hero {
+        margin-top: 0;
+        padding: 65px 0 45px;
+    }
+
+    .editorial-content {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        margin-bottom: 32px;
+    }
+
+    .editorial-heading h1 {
+        font-size: 48px;
+        letter-spacing: -1px;
+    }
+
+    .editorial-visual {
+        height: 320px;
+    }
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 575px) {
+
+    .slider-area.suntech-editorial-hero {
+        padding: 45px 0 30px;
+    }
+
+    .editorial-heading h1 {
+        font-size: 36px;
+        line-height: 1.15;
+    }
+
+    .editorial-eyebrow {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .editorial-description p {
+        font-size: 15px;
+    }
+
+    .editorial-visual {
+        grid-template-columns: 100%;
+        height: 260px;
+    }
+
+    .editorial-side-photo {
+        display: none;
+    }
+
+    .editorial-buttons a {
+        padding: 13px 18px;
+        font-size: 14px;
+    }
+}
+
+/* SUNTECH HERO — DELAYED IMAGE ENTRANCE */
+
+/* Keep images hidden initially */
+
+.suntech-editorial-hero .editorial-main-photo,
+.suntech-editorial-hero .editorial-side-photo {
+    opacity: 0;
+}
+
+/* Start after the preloader closing animation */
+
+body.loaded .suntech-editorial-hero .editorial-main-photo {
+    animation: suntechSlideFromLeft 1.4s cubic-bezier(0.22, 1, 0.36, 1) 1.5s both;
+}
+
+body.loaded .suntech-editorial-hero .editorial-side-photo {
+    animation: suntechSlideFromRight 1.4s cubic-bezier(0.22, 1, 0.36, 1) 1.5s both;
+}
+
+@keyframes suntechSlideFromLeft {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes suntechSlideFromRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    body.loaded .suntech-editorial-hero .editorial-main-photo,
+    body.loaded .suntech-editorial-hero .editorial-side-photo {
+        animation: none;
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* SUNTECH — FIXED NAVBAR AND HERO SPACING */
+
+@media (min-width: 992px) {
+
+    #sticky-header.hosting_nav_manu,
+    #sticky-header.hosting_nav_manu.sticky {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        margin: 0 !important;
+        z-index: 99999 !important;
+        background: #071344 !important;
+        transform: none !important;
+        transition: none !important;
+        animation: none !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    /* Reduce gap between navbar and hero text */
+
+    .slider-area.suntech-editorial-hero {
+        margin-top: 0 !important;
+        padding-top: 110px !important;
+    }
+
+    .suntech-editorial-hero .editorial-eyebrow {
+        margin-bottom: 20px !important;
+    }
+}
+
+/* SUNTECH — EDITORIAL TEXT ALIGNMENT */
+
+.suntech-editorial-hero .editorial-content {
+    grid-template-columns: 1.4fr 1fr;
+    align-items: center;
+    gap: 65px;
+    margin-bottom: 40px;
+}
+
+.suntech-editorial-hero .editorial-eyebrow {
+    margin-bottom: 30px;
+}
+
+.suntech-editorial-hero .editorial-heading h1 {
+    margin: 0 !important;
+    line-height: 1.15;
+}
+
+.suntech-editorial-hero .editorial-description {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 !important;
+    gap: 20px;
+}
+
+.suntech-editorial-hero .editorial-description p {
+    font-size: 16px;
+    line-height: 1.65;
+    margin: 0 !important;
+    max-width: 100%;
+}
+
+.suntech-editorial-hero .editorial-buttons {
+    margin: 0 !important;
+}
+
+@media (max-width: 991px) {
+    .suntech-editorial-hero .editorial-content {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+
+/* SUNTECH — INTERNAL PAGES NAVBAR VISIBILITY */
+
+.suntech-inner-page #sticky-header {
+    background: #071344 !important;
+}
+
+.suntech-inner-page #sticky-header .hosting_menu>ul>li>a {
+    color: #ffffff !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.suntech-inner-page #sticky-header .hosting_menu>ul>li>a i {
+    color: #ffffff !important;
+}
+
+.suntech-inner-page #sticky-header .hosting_menu>ul>li>a:hover {
+    color: #ff8731 !important;
+}
+
+/* =========================================
+   SUNTECH — COMMON FEATURE CARD SPACING
+========================================= */
+
+/* Card content spacing */
+
+.feature-single-box.style_1 .feature-content.style_one {
+    padding: 0 28px 12px;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+/* Card headings */
+
+.feature-single-box.style_1 h3.feature-title.style_1 {
+    font-size: 24px;
+    line-height: 1.35;
+    margin: 28px 0 14px;
+    font-weight: 600;
+}
+
+/* Card descriptions */
+
+.feature-single-box.style_1 .feature-content.style_one p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 767px) {
+
+    .feature-single-box.style_1 .feature-content.style_one {
+        padding: 0 22px 10px;
+    }
+
+    .feature-single-box.style_1 h3.feature-title.style_1 {
+        font-size: 22px;
+    }
+}
+
+/* =========================================
+   SUNTECH HOMEPAGE — RESPONSIVE HERO FIX
+   Mobile and Tablet Only
+   ========================================= */
+
+@media (max-width: 991px) {
+
+    .slider-area.suntech-editorial-hero {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        position: relative !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        margin-top: 0 !important;
+        padding: 45px 0 35px !important;
+        overflow: hidden;
+        background: #071344 !important;
+    }
+
+    .suntech-editorial-hero .container {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        width: 100%;
+        max-width: 100%;
+        padding-left: 20px;
+        padding-right: 20px;
+        box-sizing: border-box;
+    }
+
+    .suntech-editorial-hero .editorial-content {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 20px !important;
+        margin-bottom: 30px !important;
+    }
+
+    .suntech-editorial-hero .editorial-heading,
+    .suntech-editorial-hero .editorial-description,
+    .suntech-editorial-hero .editorial-eyebrow {
+        visibility: visible !important;
+        opacity: 1 !important;
+        min-width: 0;
+        transform: none !important;
+    }
+
+    .suntech-editorial-hero .editorial-heading h1 {
+        font-size: clamp(30px, 5.5vw, 48px) !important;
+        line-height: 1.2 !important;
+        letter-spacing: -0.5px !important;
+        white-space: normal !important;
+        overflow-wrap: break-word;
+        color: #ffffff !important;
+    }
+
+    .suntech-editorial-hero .editorial-description p {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+        color: #ffffff !important;
+    }
+
+    .suntech-editorial-hero .editorial-buttons {
+        display: flex !important;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .suntech-editorial-hero .editorial-visual {
+        display: grid !important;
+        grid-template-columns: minmax(0, 7fr) minmax(0, 3fr);
+        width: 100%;
+        height: 300px !important;
+        overflow: hidden;
+    }
+
+    .suntech-editorial-hero .editorial-main-photo,
+    .suntech-editorial-hero .editorial-side-photo {
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+        animation: none !important;
+        min-width: 0;
+    }
+
+    .suntech-editorial-hero .editorial-visual img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+/* Mobile phones */
+
+@media (max-width: 575px) {
+
+    .slider-area.suntech-editorial-hero {
+        padding: 35px 0 30px !important;
+    }
+
+    .suntech-editorial-hero .editorial-eyebrow {
+        font-size: 12px !important;
+        line-height: 1.6;
+        margin-bottom: 18px !important;
+    }
+
+    .suntech-editorial-hero .editorial-visual {
+        grid-template-columns: minmax(0, 1fr);
+        height: 240px !important;
+    }
+
+    .suntech-editorial-hero .editorial-side-photo {
+        display: none !important;
+    }
+}
+
+/* SUNTECH — MOBILE PROPOSAL SECTION SPACING */
+
+@media (max-width: 991px) {
+
+    .suntech-editorial-hero+.domain-area {
+        position: relative !important;
+        margin-top: 0 !important;
+        padding-top: 25px !important;
+        transform: none !important;
+    }
+
+    .suntech-editorial-hero+.domain-area .domain_bg {
+        margin-top: 0 !important;
+        transform: none !important;
+        top: auto !important;
+    }
+}
+/* =========================================
+   SUNTECH — INTERNAL PAGE MOBILE BANNER FIX
+   ========================================= */
+
+@media (max-width: 991px) {
+
+    .breadcumb-area.d-flex {
+        display: flex !important;
+        align-items: center !important;
+        position: relative !important;
+        isolation: isolate;
+        z-index: 1;
+        visibility: visible !important;
+        opacity: 1 !important;
+
+        width: 100% !important;
+        height: auto !important;
+        min-height: 220px !important;
+
+        margin: 0 !important;
+        padding: 50px 0 !important;
+
+        background:
+            linear-gradient(
+                110deg,
+                rgba(0, 20, 157, .95) 0%,
+                rgba(4, 19, 65, .88) 60%,
+                rgba(5, 111, 255, .5) 100%
+            ),
+            url("../images/suntech/hero_corporate_workspace.jpg")
+            center center / cover no-repeat !important;
+
+        overflow: hidden;
+    }
+
+    .breadcumb-area .container {
+        position: relative;
+        z-index: 2;
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 20px !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    .breadcumb-area .row {
+        display: flex !important;
+        margin: 0 !important;
+        width: 100% !important;
+    }
+
+    .breadcumb-area .row > .col-lg-6 {
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+        width: 100% !important;
+        padding: 0 !important;
+    }
+
+    .breadcumb-area .breadcumb-content {
+        display: block !important;
+        position: relative !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        transform: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+    }
+
+    .breadcumb-area .breadcumb-content h1 {
+        display: block !important;
+        color: #ffffff !important;
+        font-size: clamp(28px, 5vw, 44px) !important;
+        line-height: 1.25 !important;
+        letter-spacing: 0 !important;
+        white-space: normal !important;
+        overflow-wrap: anywhere;
+        margin: 0 0 15px !important;
+    }
+
+    .breadcumb-area .breadcumb-content ul {
+        display: flex !important;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .breadcumb-area .breadcumb-content ul li,
+    .breadcumb-area .breadcumb-content ul li a {
+        color: #ffffff !important;
+        font-size: 13px !important;
+        line-height: 1.6 !important;
+    }
+
+    .breadcumb-area .hosting-thumb {
+        display: none !important;
+    }
+}
+
+@media (max-width: 575px) {
+
+    .breadcumb-area.d-flex {
+        min-height: 190px !important;
+        padding: 35px 0 !important;
+    }
+
+    .breadcumb-area .breadcumb-content h1 {
+        font-size: clamp(26px, 7.5vw, 34px) !important;
+    }
+
+    .breadcumb-area .breadcumb-content ul li,
+    .breadcumb-area .breadcumb-content ul li a {
+        font-size: 12px !important;
+    }
+}
+/* =========================================
+   SUNTECH — INTERNAL PAGE CONTENT SPACING
+   Mobile and Tablet Only
+   ========================================= */
+
+@media (max-width: 991px) {
+
+    .breadcumb-area + div,
+    .breadcumb-area + section {
+        padding-top: 30px !important;
+        margin-top: 0 !important;
+    }
+}
+
+@media (max-width: 575px) {
+
+    .breadcumb-area + div,
+    .breadcumb-area + section {
+        padding-top: 20px !important;
+        margin-top: 0 !important;
+    }
+}h5.domain-title.style_1,h5.domain-title.style_2,h5.domain-title.style_3,h5.domain-title.style_4{color:#fff !important;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.contacts-title h6{overflow-wrap:anywhere}
+@media (max-width:991px){
+.feature-area.style_tow .col-lg-6{flex-direction:column}
+.feature-area.style_tow .section-title{width:100%}
+.feature-area.style_tow .section-title h1{font-size:28px;line-height:1.25;margin-bottom:16px}
+.feature-area.style_tow .feature_left{width:100%}
+.feature-area.style_tow .feature_left::before,.feature-area.style_tow .feature_left::after{display:none}
+}
+@media (max-width:575px){
+.contacts-title h6{font-size:15px;line-height:1.4}
+}
